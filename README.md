@@ -1,5 +1,5 @@
 # Encargo LLanquihue
-Se actualiza version semana 6 con lo solicitado para semana 7, conservando el codigo principal que se ha estado contruyendo clase a clase, modificando la estructura de los paquetes para organizar el codigo.
+---Se actualiza version semana 6 con lo solicitado para semana 7, conservando el codigo principal que se ha estado contruyendo clase a clase, modificando la estructura de los paquetes para organizar el codigo.
 
 Estructura general del proyecto:
 
@@ -22,7 +22,9 @@ Ejecutar Main.java
 
 
 
-Se actualiza version semana 5 con lo solicitado para semana 6, conservando el codigo principal que se ha estado contruyendo clase a clase, modificando la estructura de los paquetes para organizar el codigo.
+
+
+---Se actualiza version semana 5 con lo solicitado para semana 6, conservando el codigo principal que se ha estado contruyendo clase a clase, modificando la estructura de los paquetes para organizar el codigo.
 
 Estructura general del proyecto:
 
@@ -47,7 +49,7 @@ Ejecutar Main.java
 
 
 
-Se actualiza version semana 4 con lo solicitado para semana 5, conservando el codigo principal que se ha estado contruyendo clase a clase, modificando la estructura de los paquetes para organizar el codigo.
+----Se actualiza version semana 4 con lo solicitado para semana 5, conservando el codigo principal que se ha estado contruyendo clase a clase, modificando la estructura de los paquetes para organizar el codigo.
 * Estructura general del proyecto:
   
 ```plaintext
