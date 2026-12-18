@@ -1,5 +1,30 @@
-# Encargo LLanquihue
+# Evaluacion Final - Desarrollo de objetos caso LLanquihue Tour
+ Autor del proyecto
+Nombre completo: Eduardo Nuñez Pino
+Sección: 002A
+Carrera: Analista Programador
+Sede: Online
+
+
+Este proyecto corresponde a la Evaluación Final Transversal de la asignatura Desarrollo Orientado a Objetos I. Se trata de un sistema orientado a objetos desarrollado en Java, cuyo objetivo es modelar y gestionar entidades representativas de un dominio real, aplicando los principios de encapsulamiento, composición, herencia, polimorfismo e interfaces.
+
+
+El proyecto fue desarrollado a partir de un caso contextualizado, abordando problemáticas reales y proponiendo una solución estructurada, modular y reutilizable.
+
+
+Estructura general del proyecto
+```plaintext
+📁 src/
+├── app/         # Clase principal con el método main
+├── model/       # Clases de dominio (Persona, Cliente, Empleado, Producto, etc.)
+├── data/        # Clases para la carga y lectura de archivos .txt
+├── utils/       # Utilidades y validaciones
+└── interfaces/  # Interfaces implementadas por las clases
+````
+
+
 ---Se actualiza version semana 7 con lo solicitado para semana 8, conservando el codigo principal que se ha estado contruyendo clase a clase, modificando la estructura de los paquetes para organizar el codigo.
+
 
 Estructura general del proyecto:
 
