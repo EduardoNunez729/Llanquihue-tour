@@ -1,0 +1,4 @@
+# nombre;rut;calle;numero;comuna;region;telefono;correo;tipoServicio
+Transportes del Sur;7654321-6;Ruta 5 Sur;1200;Puerto Montt;Los Lagos;+56652200001;contacto@transdelsur.cl;Transporte
+Hotel Lago Azul;11222333-9;Av. Philippi;95;Frutillar;Los Lagos;+56652200002;reservas@lagoazul.cl;Alojamiento
+Sabores del Sur;13579246-2;Calle Gastronomia;33;Llanquihue;Los Lagos;+56652200003;info@saboresdelsur.cl;Gastronomia

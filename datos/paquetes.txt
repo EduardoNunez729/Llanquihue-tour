@@ -1,0 +1,5 @@
+# codigo;nombre;descripcion;precio;duracionDias;rutGuia;cupos
+P001;Volcan Osorno Full Day;Ascenso y vistas desde Ensenada;65000;1;16234587-7;12
+P002;Paseo Lacustre Llanquihue;Navegacion por el lago con almuerzo;45000;1;9876543-3;20
+P003;Ruta Cultural Alemana;Frutillar, museos y degustacion de kuchen;38000;1;12987345-0;15
+P004;Tour Gastronomico Sur;Degustacion de productos locales;52000;2;12987345-0;10

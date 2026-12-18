@@ -1,0 +1,5 @@
+# nombre;rut;calle;numero;comuna;region;telefono;correo;tipoCliente
+Juan Soto;54896748-1;Av. Pedro de Valdivia;845;Llanquihue;Los Lagos;+5697745887;j.soto@gmail.cl;Nacional
+Marco Fuentes;18345672-5;Calle Manquehue;120;Puerto Varas;Los Lagos;+5691888001;m.fuentes@gmail.cl;Nacional
+Manuel Rocco;20456789-3;Las lomas;15;Frutillar;Los Lagos;+56998765222;manuel.r@gmail.de;Extranjero
+Carlos Rojas;15678234-9;Av. Costanera;300;Puerto Montt;Los Lagos;+56989630003;c.rojas@gmail.cl;Nacional

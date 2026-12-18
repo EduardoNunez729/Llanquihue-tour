@@ -1,0 +1,4 @@
+# nombre;rut;calle;numero;comuna;region;telefono;correo;idioma;especialidad
+Pedro Alvarado;9876543-3;Los Notros;45;Llanquihue;Los Lagos;+56911100001;p.alvarado@llanquihuetour.cl;Espanol;Senderismo
+Sofia Reyes;12987345-0;Av. Vicente Perez Rosales;210;Puerto Varas;Los Lagos;+56911100002;s.reyes@llanquihuetour.cl;Ingles;Rutas culturales
+Andres Vidal;16234587-7;Camino Volcan;8;Ensenada;Los Lagos;+56911100003;a.vidal@llanquihuetour.cl;Espanol;Paseos lacustres
