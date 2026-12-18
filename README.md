@@ -43,7 +43,9 @@ EvaluacionFinal/
         └── Registrable.java
 ````
 Instrucciones para clonar y ejecutar el proyecto
+
 Clona el repositorio desde GitHub:
+
 git clone https://github.com/EduardoNunez729/Llanquihue-tour
 
 Abre el proyecto en NetBeans
