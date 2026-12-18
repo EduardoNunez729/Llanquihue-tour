@@ -23,6 +23,15 @@ Estructura general del proyecto
 ````
 
 
+
+
+
+
+
+
+
+
+
 ---Se actualiza version semana 7 con lo solicitado para semana 8, conservando el codigo principal que se ha estado contruyendo clase a clase, modificando la estructura de los paquetes para organizar el codigo.
 
 
