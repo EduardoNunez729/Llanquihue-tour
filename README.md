@@ -14,14 +14,44 @@ El proyecto fue desarrollado a partir de un caso contextualizado, abordando prob
 
 Estructura general del proyecto
 ```plaintext
-📁 src/
-├── app/         # Clase principal con el método main
-├── model/       # Clases de dominio (Persona, Cliente, Empleado, Producto, etc.)
-├── data/        # Clases para la carga y lectura de archivos .txt
-├── utils/       # Utilidades y validaciones
-└── interfaces/  # Interfaces implementadas por las clases
+EvaluacionFinal/
+├── datos/                      # Archivos .txt con los datos de prueba
+│   ├── clientes.txt
+│   ├── guias.txt
+│   ├── proveedores.txt
+│   ├── paquetes.txt
+│   └── reservas.txt
+└── src/
+    ├── app/                    # Clase principal (Main) y menú de consola
+    │   ├── Main.java
+    │   └── Menu.java
+    ├── model/                  # Clases de dominio
+    │   ├── Persona.java
+    │   ├── Cliente.java
+    │   ├── Guia.java
+    │   ├── Proveedor.java
+    │   ├── Rut.java
+    │   ├── Direccion.java
+    │   ├── PaqueteTuristico.java
+    │   └── Reserva.java
+    ├── data/                   # Gestor con las colecciones y operaciones del sistema
+    │   └── GestorServicios.java
+    ├── utils/                  # Lectura de archivos .txt y validaciones
+    │   ├── LectorArchivos.java
+    │   └── RutInvalidoException.java
+    └── interfaces/             # Interfaces implementadas por las clases
+        └── Registrable.java
 ````
+Instrucciones para clonar y ejecutar el proyecto
+Clona el repositorio desde GitHub:
+git clone https://github.com/
+Abre el proyecto en NetBeans
 
+Verifica que los archivos .txt estén correctamente ubicados.
+
+Ejecuta el archivo Main.java desde el paquete app.
+
+Sigue las instrucciones en consola o en la interfaz gráfica.
 
 
 
